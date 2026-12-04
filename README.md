@@ -123,7 +123,7 @@ The file is copied into a fresh isolated template; its existing project, depende
 
 ## Execution behavior
 
-- Omitting a version selects the built-in stable policy: Python 3.15, Node latest, Rust stable, Go latest, and .NET 10.
+- Omitting a version selects the built-in stable policy: Python 3.15, Node latest, Rust stable, Go latest, and .NET 11.
 - Python and Node stdin snippets without `--package` run directly; dependencies or file input use an isolated template project.
 - Temporary projects are retained by default so their generated command paths remain inspectable. Add `--clean` for a one-off run.
 - Package-manager download caches remain enabled, so isolation does not mean downloading every package again.
