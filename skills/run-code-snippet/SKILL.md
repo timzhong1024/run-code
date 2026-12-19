@@ -70,7 +70,7 @@ import ("fmt"; "github.com/google/uuid")
 func main() { fmt.Println(uuid.New()) }
 GO
 
-run-code dotnet@10 --package Spectre.Console --clean <<'CS'
+run-code dotnet@11 --package Spectre.Console --clean <<'CS'
 using Spectre.Console;
 AnsiConsole.MarkupLine("[green]done[/]");
 CS

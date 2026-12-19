@@ -123,7 +123,7 @@ run-code node@20 \
 
 ## 执行行为
 
-- 省略版本时使用内置的稳定策略：Python 3.15、Node latest、Rust stable、Go latest、.NET 10。
+- 省略版本时使用内置的稳定策略：Python 3.15、Node latest、Rust stable、Go latest、.NET 11。
 - Python 和 Node 从 stdin 读取且没有 `--package` 时直接运行；有依赖或使用源文件时会创建隔离模板项目。
 - 临时项目默认保留，方便检查输出命令中的生成路径；只运行一次时添加 `--clean`。
 - 包管理器下载缓存保持启用，因此隔离运行不等于每次重新下载所有依赖。

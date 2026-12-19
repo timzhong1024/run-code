@@ -8,7 +8,7 @@ pub const DEFAULT_PYTHON_TOOLCHAIN: &str = "3.15";
 pub const DEFAULT_NODE_TOOLCHAIN: &str = "latest";
 pub const DEFAULT_RUST_TOOLCHAIN: &str = "stable";
 pub const DEFAULT_GO_TOOLCHAIN: &str = "latest";
-pub const DEFAULT_DOTNET_TOOLCHAIN: &str = "10";
+pub const DEFAULT_DOTNET_TOOLCHAIN: &str = "11";
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum ToolchainKind {
@@ -230,13 +230,13 @@ mod tests {
         assert_toolchain("node", ToolchainKind::Node, "latest");
         assert_toolchain("rust", ToolchainKind::Rust, "stable");
         assert_toolchain("go", ToolchainKind::Go, "latest");
-        assert_toolchain("dotnet", ToolchainKind::Dotnet, "10");
+        assert_toolchain("dotnet", ToolchainKind::Dotnet, "11");
     }
 
     #[test]
     fn csharp_aliases_select_dotnet() {
         assert_toolchain("csharp@10", ToolchainKind::Dotnet, "10");
-        assert_toolchain("cs", ToolchainKind::Dotnet, "10");
+        assert_toolchain("cs", ToolchainKind::Dotnet, "11");
     }
 
     #[test]
